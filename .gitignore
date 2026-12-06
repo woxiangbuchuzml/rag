@@ -1,0 +1,29 @@
+# 密钥与本地环境（绝不提交）
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Milvus Lite 本地库文件
+*.db
+
+# 本地模型与下载缓存（体积大，绝不提交）
+/models/
+/.cache/
+/medical_data/
+
+# 运行时产物
+/torchinductor_*/
+
+# IDE
+.idea/
+.vscode/
+
+# 前端
+node_modules/
+dist/

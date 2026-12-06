@@ -1,0 +1,20 @@
+{"qid": "q01", "question": "智云 AI 是哪一年成立的？", "type": "answerable", "gold": ["成立于 2023 年"], "note": "测试.txt 一、公司基础信息"}
+{"qid": "q02", "question": "公司的总部在哪里？", "type": "answerable", "gold": ["杭州市滨江区"], "note": "地理位置"}
+{"qid": "q03", "question": "公司一共多少人？", "type": "answerable", "gold": ["共计 68 人"], "note": "团队规模"}
+{"qid": "q04", "question": "算法工程师有多少名？", "type": "answerable", "gold": ["算法工程师 32 名"], "note": "岗位构成"}
+{"qid": "q05", "question": "支持接入几种数据源？", "type": "answerable", "gold": ["七种数据源"], "note": "产品能力"}
+{"qid": "q06", "question": "默认的分块大小是多少？", "type": "answerable", "gold": ["512 字符"], "note": "用于对比代码里的 500"}
+{"qid": "q07", "question": "分块重叠值默认多少？", "type": "answerable", "gold": ["128 字符"], "note": "用于对比代码里的 50"}
+{"qid": "q08", "question": "支持对接哪些向量数据库？", "type": "answerable", "gold": ["PGVector"], "note": "专有名词，dense 检索的弱项"}
+{"qid": "q09", "question": "检索增强用了哪些策略？", "type": "answerable", "gold": ["交叉编码器重排"], "note": "项目自己也没实现重排"}
+{"qid": "q10", "question": "轻量测试环境需要多大内存？", "type": "answerable", "gold": ["8G 内存"], "note": "硬件配置"}
+{"qid": "q11", "question": "生产环境推荐什么显卡？", "type": "answerable", "gold": ["RTX 4090"], "note": "型号类实体"}
+{"qid": "q12", "question": "生产环境用什么服务器系统？", "type": "answerable", "gold": ["CentOS7.9"], "note": "版本号类实体"}
+{"qid": "q13", "question": "上传 PDF 出现乱码通常是什么原因？", "type": "answerable", "gold": ["加密 PDF"], "note": "FAQ 型问题"}
+{"qid": "q14", "question": "商业标准版一年多少钱？", "type": "answerable", "gold": ["3999 元"], "note": "数字类实体"}
+{"qid": "q15", "question": "商业标准版支持几台服务器部署？", "type": "answerable", "gold": ["5 台服务器"], "note": "数字类实体"}
+{"qid": "u01", "question": "公司的创始人叫什么名字？", "type": "unanswerable", "gold": [], "note": "文档未提及"}
+{"qid": "u02", "question": "公司 2024 年的营业收入是多少？", "type": "unanswerable", "gold": [], "note": "文档未提及"}
+{"qid": "u03", "question": "这个系统支持语音输入吗？", "type": "unanswerable", "gold": [], "note": "文档只提到文本/OCR/网页"}
+{"qid": "u04", "question": "杭州总部有多少个停车位？", "type": "unanswerable", "gold": [], "note": "文档未提及"}
+{"qid": "u05", "question": "公司的股票代码是多少？", "type": "unanswerable", "gold": [], "note": "文档未提及"}
